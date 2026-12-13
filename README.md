@@ -1,6 +1,6 @@
 # Project Authenti Menu ToDo Liste Cartes Movies
 
-Une application Flutter complète développée par **Salma Elbekkouri**.
+Une application Flutter complète développée par **Salma Elbekkouri Elalami**.
 
 ## ✨ Fonctionnalités
 - **Authentification** : Login et gestion des utilisateurs.
